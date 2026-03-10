@@ -1,6 +1,6 @@
 
 from fastmcp import FastMCP
-from fast_api_server import app
+from fastapi_app_server import app
 
 # fastmcp server instances created
 mcp = FastMCP.from_fastapi(
